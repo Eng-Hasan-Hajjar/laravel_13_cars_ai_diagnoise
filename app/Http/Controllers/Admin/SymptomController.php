@@ -26,6 +26,13 @@ class SymptomController extends Controller
         return view('admin.symptoms.create', compact('categories'));
     }
 
+// int x =we 
+    /**
+     * /
+     * 
+     * @param Request $request
+     * @return \Illuminate\Http\RedirectResponse
+     */
     public function store(Request $request)
     {
         $data = $request->validate([
